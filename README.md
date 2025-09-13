@@ -62,4 +62,4 @@ Feel free to fork this repo, open issues, and submit pull requests!
 
 ## 👨‍💻 Author
 Harsh Vardhan Sharma  
-Applied for **Google Apprenticeship Program 2025**
+
